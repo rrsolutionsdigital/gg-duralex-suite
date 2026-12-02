@@ -42,3 +42,35 @@ h2 {
     box-shadow: 0 4px 12px rgba(0,0,0,.12);
     border-top: 4px solid #d4af37;
 }
+.acciones {
+    margin-top: 25px;
+}
+
+.btn-principal,
+.btn-secundario {
+    display: inline-block;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-principal {
+    background-color: #d4af37;
+    color: #0f172a;
+}
+
+.btn-principal:hover {
+    background-color: #e8c252;
+}
+
+.btn-secundario {
+    background-color: white;
+    color: #0f172a;
+}
+
+.btn-secundario:hover {
+    background-color: #f1f1f1;
+}
