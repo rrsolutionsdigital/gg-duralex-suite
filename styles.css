@@ -82,9 +82,12 @@ h2 {
     margin: 20px auto;
     opacity: 0.8;
 }
+
 .logo {
-    width: 180px;
-    margin-bottom: 5px;
+    width: 420px;
+    height: auto;
+    margin-bottom: 25px;
+    border: 2px solid red;
 }
    
 }
