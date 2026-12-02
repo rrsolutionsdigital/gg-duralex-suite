@@ -75,6 +75,13 @@ h2 {
     background-color: #f1f1f1;
 }
 
+.linea-dorada {
+    width: 220px;
+    height: 1px;
+    background: #d4af37;
+    margin: 20px auto;
+    opacity: 0.8;
+}
 .logo {
     width: 420px;
     height: auto;
