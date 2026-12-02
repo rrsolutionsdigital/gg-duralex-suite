@@ -79,6 +79,7 @@ h2 {
     width: 420px;
     height: auto;
     margin-bottom: 25px;
+    border: 2px solid red;
 }
 
 /* Diseño para celulares */
