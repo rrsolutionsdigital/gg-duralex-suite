@@ -80,3 +80,36 @@ h2 {
     height: auto;
     margin-bottom: 25px;
 }
+
+/* Diseño para celulares */
+@media (max-width: 768px) {
+
+    .logo {
+        width: 260px;
+    }
+
+    h1, h2 {
+        font-size: 28px;
+    }
+
+    header {
+        padding: 30px 20px;
+    }
+
+    .acciones {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .btn-principal,
+    .btn-secundario {
+        width: 220px;
+        text-align: center;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
