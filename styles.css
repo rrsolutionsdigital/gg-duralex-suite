@@ -77,7 +77,7 @@ h2 {
 }
 
 .linea-dorada {
-    width: 220px;
+    width: 420px;
     height: 2px;
     background: #d4af37;
     margin: 20px auto;
@@ -205,7 +205,7 @@ body {
     }
 
     .linea-dorada {
-        width: 120px;
+        width: 220px;
     }
 
 }
