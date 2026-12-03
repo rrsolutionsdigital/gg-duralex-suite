@@ -209,3 +209,10 @@ body {
     }
 
 }
+.aviso {
+    text-align: center;
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 15px;
+    line-height: 1.5;
+}
