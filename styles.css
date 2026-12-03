@@ -84,9 +84,10 @@ h2 {
 }
 
 .logo {
-    width: 420px;
+    width: 180px;
+    max-width: 90%;
     height: auto;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
    
 }
@@ -177,4 +178,19 @@ textarea:focus {
 
 textarea {
     min-height: 140px;
+}
+@media (max-width: 768px) {
+
+    .logo {
+        width: 140px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
 }
