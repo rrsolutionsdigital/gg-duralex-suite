@@ -216,3 +216,9 @@ body {
     margin-top: 15px;
     line-height: 1.5;
 }
+#mensajeExito {
+    text-align: center;
+    color: #16a34a;
+    font-weight: bold;
+    margin-top: 15px;
+}
