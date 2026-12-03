@@ -139,3 +139,42 @@ textarea {
     min-height: 120px;
     resize: vertical;
 }
+.formulario-juridico {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.12);
+    border-top: 4px solid #d4af37;
+}
+
+.formulario-juridico p {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dcdcdc;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212,175,55,.15);
+}
+
+textarea {
+    min-height: 140px;
+}
