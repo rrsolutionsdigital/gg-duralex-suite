@@ -217,6 +217,7 @@ body {
     line-height: 1.5;
 }
 #mensajeExito {
+    display: none;
     text-align: center;
     color: #166534;
     background: #dcfce7;
