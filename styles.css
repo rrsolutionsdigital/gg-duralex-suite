@@ -88,8 +88,7 @@ h2 {
     height: auto;
     margin-bottom: 25px;
 }
-   
-}
+
 
 /* Diseño para celulares */
 @media (max-width: 768px) {
@@ -178,21 +177,7 @@ textarea:focus {
 textarea {
     min-height: 140px;
 }
-@media (max-width: 768px) {
 
-    .logo {
-        width: 140px;
-    }
-
-    h1 {
-        font-size: 40px;
-    }
-
-    h2 {
-        font-size: 26px;
-    }
-
-}
 html,
 body {
     overflow-x: hidden;
