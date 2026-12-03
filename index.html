@@ -149,15 +149,19 @@ document.getElementById("btnEnviar").addEventListener("click", function() {
     const telefono = document.getElementById("telefono").value;
     const correo = document.getElementById("correo").value;
     const asunto = document.getElementById("asunto").value;
-
+if (
+    !nombre ||
+    !apellidos ||
+    !telefono ||
+    !asunto
+) {
+    alert("Por favor complete los campos obligatorios.");
+    return;
+}
     alert(
-        "Nombre: " + nombre +
-        "\nApellidos: " + apellidos +
-        "\nTeléfono: " + telefono +
-        "\nCorreo: " + correo +
-        "\nAsunto: " + asunto
-    );
-
+    "✅ Consulta enviada correctamente.\n\nNos pondremos en contacto con usted a la brevedad."
+);
+    document.getElementById("formularioConsulta").reset();
 });
 
 </script>
