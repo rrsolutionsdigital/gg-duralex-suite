@@ -103,7 +103,7 @@
 
     <div class="tarjeta formulario-juridico">
 
-        <form id="formularioConsulta">
+        <form id="formularioConsulta" onsubmit="return false;">
 
     <p><strong>Nombre</strong></p>
     <input id="nombre" type="text" placeholder="Ingrese su nombre">
@@ -140,5 +140,26 @@
     </div>
 
 </section>
+    <script>
+
+document.getElementById("btnEnviar").addEventListener("click", function() {
+
+    const nombre = document.getElementById("nombre").value;
+    const apellidos = document.getElementById("apellidos").value;
+    const telefono = document.getElementById("telefono").value;
+    const correo = document.getElementById("correo").value;
+    const asunto = document.getElementById("asunto").value;
+
+    alert(
+        "Nombre: " + nombre +
+        "\nApellidos: " + apellidos +
+        "\nTeléfono: " + telefono +
+        "\nCorreo: " + correo +
+        "\nAsunto: " + asunto
+    );
+
+});
+
+</script>
 </body>
 </html>
