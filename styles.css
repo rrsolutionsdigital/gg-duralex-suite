@@ -77,8 +77,7 @@ h2 {
 }
 
 .linea-dorada {
-    width: 70%;
-    max-width: 220px;
+    width: 220px;
     height: 2px;
     background: #d4af37;
     margin: 20px auto;
@@ -197,4 +196,16 @@ textarea {
 html,
 body {
     overflow-x: hidden;
+}
+@media (max-width: 768px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .linea-dorada {
+        max-width: 70%;
+    }
+
 }
