@@ -137,6 +137,7 @@
 <p class="aviso">
     Su información será tratada con estricta confidencialidad y utilizada únicamente para atender su consulta jurídica.
 </p>
+            <p id="mensajeExito"></p>
             
 </form>
         
@@ -161,9 +162,9 @@ if (
     alert("Por favor complete los campos obligatorios.");
     return;
 }
-    alert(
-    "✅ Consulta enviada correctamente.\n\nNos pondremos en contacto con usted a la brevedad."
-);
+    document.getElementById("mensajeExito").innerHTML =
+"✅ Consulta enviada correctamente. Nos pondremos en contacto con usted a la brevedad.";
+    
     document.getElementById("formularioConsulta").reset();
 });
 
