@@ -112,7 +112,7 @@
     <input id="apellidos" type="text" placeholder="Ingrese sus apellidos">
 
     <p><strong>Teléfono</strong></p>
-    <input id="telefono" type="text" placeholder="Ingrese su teléfono">
+    <input id="telefono" type="tel"
 
     <p><strong>Correo electrónico</strong></p>
     <input id="correo" type="email" placeholder="Ingrese su correo">
@@ -172,6 +172,9 @@ document.getElementById("btnEnviar").addEventListener("click", function() {
         "✅ Consulta recibida correctamente. Un miembro de nuestro despacho se pondrá en contacto con usted a la brevedad.";    
     
     document.getElementById("formularioConsulta").reset();
+    setTimeout(() => {
+    mensaje.style.display = "none";
+}, 5000);
 
 });
 
