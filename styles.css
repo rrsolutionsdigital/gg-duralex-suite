@@ -26,7 +26,20 @@ h1 {
 
 h2 {
     margin-top: 10px;
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 10px rgba(0,0,0,.2);
 }
+
+header p {
+    color: #e2e8f0;
+    font-size: 1.15rem;
+    font-weight: 300;
+    margin-top: 15px;
+    letter-spacing: 0.3px;
+}
+
 
 .servicios {
     display: flex;
@@ -56,6 +69,7 @@ h2 {
     margin: 5px;
     font-weight: bold;
     transition: 0.3s;
+    box-shadow: 0 6px 20px rgba(0,0,0,.15);
 }
 
 .btn-principal {
@@ -65,6 +79,7 @@ h2 {
 
 .btn-principal:hover {
     background-color: #e8c252;
+    transform: translateY(-2px);
 }
 
 .btn-secundario {
@@ -74,6 +89,7 @@ h2 {
 
 .btn-secundario:hover {
     background-color: #f1f1f1;
+    transform: translateY(-2px);
 }
 
 .linea-dorada {
